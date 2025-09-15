@@ -18,6 +18,10 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  // Tab bar icons
+  'car.fill': 'directions-car',
+  'slider.horizontal.3': 'tune',
+  'info.circle': 'info',
 } as IconMapping;
 
 /**

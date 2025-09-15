@@ -17,6 +17,12 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
+android/local.properties
+android/**/build/
+android/**/.cxx/
+*.apk
+*.aab
+*.keystore
 
 # Metro
 .metro-health-check*
@@ -38,6 +44,6 @@ yarn-error.*
 
 app-example
 
-# generated native folders
+# generated native folders (if you don't commit them)
 /ios
 /android
